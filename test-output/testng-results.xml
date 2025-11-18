@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-18T13:03:33 IST" name="Default suite" finished-at="2025-11-18T13:04:40 IST" duration-ms="66357">
+    <groups>
+    </groups>
+    <test started-at="2025-11-18T13:03:33 IST" name="Default test" finished-at="2025-11-18T13:04:40 IST" duration-ms="66357">
+      <class name="API_Automation.Final_2">
+        <test-method signature="testFormDataAPI(java.lang.Object)[pri:0, instance:API_Automation.Final_2@503f91c3]" started-at="2025-11-18T13:03:34 IST" name="testFormDataAPI" data-provider="formDataProvider" finished-at="2025-11-18T13:03:55 IST" duration-ms="20789" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"question":"Why do I care so much about what people think of how I look?","answer":"We\u2019re conditioned to seek approval, especially around appearance. Watch the video 5 Ways You Can Love Your Body More to turn your focus inward. Use the journaling prompt on worrying what others think to understand the fear behind this need. Explore the Guided Program on Self-Image to reconnect with how you want to see yourself.","id":349}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFormDataAPI -->
+        <test-method signature="testFormDataAPI(java.lang.Object)[pri:0, instance:API_Automation.Final_2@503f91c3]" started-at="2025-11-18T13:03:55 IST" name="testFormDataAPI" data-provider="formDataProvider" finished-at="2025-11-18T13:04:07 IST" duration-ms="12200" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"question":"I constantly feel like I need to change myself to be accepted \u2014 is that normal?","answer":"Yes, it\u2019s a common feeling, especially if you\u2019ve faced judgment or rejection before. Wanting to fit in is human. But real acceptance comes when you\u2019re true to yourself. You deserve relationships where you don\u2019t have to shrink or shift to be loved. Read this article Why am I critical of myself to see where this need stems from. Watch the video Boost Your Self-Esteem for an instant uplift. Try the journaling prompt on wanting to fit in to shift your sense of acceptance from external to internal.","id":350}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFormDataAPI -->
+        <test-method signature="testFormDataAPI(java.lang.Object)[pri:0, instance:API_Automation.Final_2@503f91c3]" started-at="2025-11-18T13:04:07 IST" name="testFormDataAPI" data-provider="formDataProvider" finished-at="2025-11-18T13:04:15 IST" duration-ms="7817" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"question":"What\u2019s the difference between self-love and being selfish?","answer":"Self-love means caring for your well-being without harming others. It's setting healthy boundaries, resting when needed, and respecting yourself. Being selfish ignores others' needs. Self-love creates balance; selfishness tilts it only toward you. Listen to the podcast Being at Peace with Ourselves to understand the balance. Explore this guided program on Self-interest to understand how this operates in the background in all of us.","id":351}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFormDataAPI -->
+        <test-method signature="testFormDataAPI(java.lang.Object)[pri:0, instance:API_Automation.Final_2@503f91c3]" started-at="2025-11-18T13:04:15 IST" name="testFormDataAPI" data-provider="formDataProvider" finished-at="2025-11-18T13:04:25 IST" duration-ms="9915" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"question":"I feel insecure even when people compliment me \u2014 why is that?","answer":"Compliments often bounce off if we don\u2019t believe them. We may worry what people really think about us, or we already have such a negative opinion about ourselves that we think the compliment can\u2019t be real. Try the Guided Program on Self-Esteem to rebuild your inner foundation. Watch the video How Can We Boost Our Self-Esteem for a quick insight. Use the journaling prompt on worrying what others think to unpack what blocks you from accepting kindness.","id":352}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFormDataAPI -->
+        <test-method signature="testFormDataAPI(java.lang.Object)[pri:0, instance:API_Automation.Final_2@503f91c3]" started-at="2025-11-18T13:04:25 IST" name="testFormDataAPI" data-provider="formDataProvider" finished-at="2025-11-18T13:04:33 IST" duration-ms="8312" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"question":"I don\u2019t feel confident wearing the clothes I like. How can I change that?","answer":"Confidence grows when you give yourself permission to show up as you are. Watch this short video on Self confidence on how you can relax into being who you are. Watch this short video on accepting yourself as you are. Self-acceptance brings peace.","id":353}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFormDataAPI -->
+        <test-method signature="testFormDataAPI(java.lang.Object)[pri:0, instance:API_Automation.Final_2@503f91c3]" started-at="2025-11-18T13:04:33 IST" name="testFormDataAPI" data-provider="formDataProvider" finished-at="2025-11-18T13:04:40 IST" duration-ms="6902" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"question":"Why do I feel like I\u2019ll only be happy if I lose weight?","answer":"You may link weight loss with approval, confidence, or feeling \u201Cenough.\u201D But lasting happiness doesn\u2019t come from a number on a scale, it comes from how you see and treat yourself. Work on self-acceptance now, not just after a change. You deserve it. Read this Life Story: Too Fat for Crop Tops to hear someone else\u2019s transformation. Try the Guided Program on Self-Esteem to anchor happiness in your inner world. Listen to this podcast on Acceptance.","id":354}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFormDataAPI -->
+      </class> <!-- API_Automation.Final_2 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
